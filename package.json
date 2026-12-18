@@ -1,0 +1,56 @@
+{
+  "name": "divo-img",
+  "version": "0.1.0",
+  "description": "MCP server + Claude skill: generate images through your own logged-in ChatGPT or Gemini web account. Windows and macOS.",
+  "type": "module",
+  "bin": {
+    "divo-img": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "login": "node dist/cli-login.js",
+    "test": "npm run build && node --test",
+    "setup": "node scripts/install.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "claude",
+    "claude-code",
+    "image-generation",
+    "ai-images",
+    "text-to-image",
+    "image-editing",
+    "chatgpt",
+    "gemini",
+    "browser-automation",
+    "playwright",
+    "no-api-key"
+  ],
+  "author": "Divyom Sharma; based on Pixel Bridge MCP by Shahid Ali",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DivyomSharma/divo-img.git"
+  },
+  "homepage": "https://github.com/DivyomSharma/divo-img#readme",
+  "bugs": {
+    "url": "https://github.com/DivyomSharma/divo-img/issues"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "playwright": "^1.61.1",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.1",
+    "typescript": "^7.0.2"
+  }
+}
